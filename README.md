@@ -6,7 +6,7 @@
   </p>
 
   <p>
-    <a href="https://github.com/AhmadBelhaj4/FicheReception/releases">
+    <a href="https://github.com/AhmadBelhaj4/FicheReception/releases/latest/download/Fiche-Topo-v1.0.0.apk">
       <img src="https://img.shields.io/badge/Android-Download%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download Android APK" />
     </a>
     <img src="https://img.shields.io/badge/Expo-SDK%2058-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo SDK 58" />
@@ -28,10 +28,10 @@
 
 ## Download Android APK
 
-> **Latest Build:** `v1.0.0` (Android APK — `com.ahmadbelhaj.fichetopo`)
+> **Latest Release:** [`v1.0.0`](https://github.com/AhmadBelhaj4/FicheReception/releases/tag/v1.0.0) · Android APK (`com.ahmadbelhaj.fichetopo`) · 97.5 MB
 
-- **GitHub Releases (recommended):** [Download `Fiche-Topo-v1.0.0.apk`](https://github.com/AhmadBelhaj4/FicheReception/releases/latest/download/Fiche-Topo-v1.0.0.apk) · [All Releases](https://github.com/AhmadBelhaj4/FicheReception/releases)
-- **EAS Build Artifact (temporary, expires Dec 17, 2026):** [Direct EAS APK](https://expo.dev/artifacts/eas/_4XjO06f4d0rvFXTw31F6fpFM4l5HpR6DYCeJ7rVHRQ.apk)
+- **[Download `Fiche-Topo-v1.0.0.apk`](https://github.com/AhmadBelhaj4/FicheReception/releases/latest/download/Fiche-Topo-v1.0.0.apk)** (direct download)
+- **[View All Releases](https://github.com/AhmadBelhaj4/FicheReception/releases)**
 
 ### Install on Android
 1. Download the `.apk` file on your Android device.
