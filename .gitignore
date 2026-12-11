@@ -42,3 +42,7 @@ yarn-error.*
 
 # Ignore the resource folder
 resource/
+
+# Local release binaries (uploaded to GitHub Releases)
+releases/
+*.apk
